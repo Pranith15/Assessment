@@ -1,0 +1,19 @@
+.container{
+    text-align: center;
+}
+
+.Assignment{
+    color:blueviolet;
+    font-weight: 700;
+}
+
+
+.list{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.list li{
+    margin-right: 25px;
+}
